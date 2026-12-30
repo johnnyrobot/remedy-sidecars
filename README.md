@@ -27,7 +27,9 @@ the SHA-256 values pinned in their own repo (see `scripts/fetch-sidecars.sh` in
 
 #### Observed on 2026-12-30
 
-Both `ffmpeg` and `ffprobe` reported the same build flags (`-buildconf`),
+The downloaded `ffmpeg.zip` and `ffprobe.zip` from `ffmpeg-9.1-macos-arm64`
+matched the SHA-256 values above. Both extracted executables reported the
+same build flags (`-buildconf`),
 signing chain (`codesign -dv --verbose=2`) and linked libraries (`otool -L`).
 
 ```text
